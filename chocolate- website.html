@@ -1,0 +1,459 @@
+<!-- 2.Chocolateshop website using HTML&CSS(flex&Grid)  -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best chocolate shop online|Homemade chocolate</title>
+    <link rel="icon" href="./asserts/chocolate.jpg">
+    <!-- Internal Styling-CSS -->
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-image: linear-gradient(107.4deg, rgba(255, 242, 239, 1) 11.1%, rgba(255, 219, 182, 1) 37.5%, rgba(247, 165, 165, 1) 54.3%, rgba(26, 42, 79, 1) 84.3%);
+
+        }
+
+        /* Navbar Styling */
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background-color: rgb(74, 36, 9);
+        }
+
+        .nav h2 {
+            color: cornsilk;
+        }
+
+        .nav a {
+            color: cornsilk;
+            font-size: larger;
+            font-weight: bolder;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .nav a:hover {
+            color: black;
+        }
+
+        /* section -body styling */
+        .body {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .body img {
+            object-fit: cover;
+            border-radius: 10px;
+            margin-top: 15px;
+            width: 100%;
+            height: 400px;
+        }
+
+        /*about  */
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            padding: 50px 20px;
+            gap: 30px;
+        }
+
+        .about img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        .about-text {
+            font-size: medium;
+        }
+
+        /* gallery */
+        .gallery {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: whitesmoke;
+            border-radius: 20px;
+            padding: 10px;
+            box-shadow: 0 5px 10px black;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card img:hover {
+            transition: 0.8s;
+        }
+
+
+        /* form */
+        .contact {
+            background-color: rgb(144, 62, 4);
+            color: cornsilk;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            width: 600px;
+            margin: auto;
+            gap: 10px;
+        }
+
+        .contact h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact input {
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        .contact textarea {
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            height: 50px;
+            resize: none;
+        }
+
+        .contact button {
+            background-color: gold;
+            border: none;
+            padding: 10px;
+            font-weight: bolder;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .contact button:hover {
+            background-color: seagreen;
+        }
+
+        /* footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: rgb(75, 42, 18);
+            color: white;
+        }
+
+        svg {
+            color: red;
+        }
+
+        @media screen and (max-width: 620px) {
+
+            .nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            .body img {
+                height: 250px;
+            }
+
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .contact form {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--  Navigation -->
+    <div class="nav">
+        <h2>Prani Chocolates </h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Chocolates</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <!--  Section -->
+    <section class="body" id="home">
+        <h1>Welcome to Prani Chocolate Shop</h1>
+        <p>Sweetness crafted with love </p>
+        <img src="./asserts/chocolate2.jpg" alt="Chocolate Banner">
+    </section>
+
+    <!--Section -->
+    <section class="about" id="about">
+        <img src="./asserts/aboutchocolate.jpg" alt="About Chocolate">
+        <div class="about-text">
+            <h2>About Our Chocolates</h2>
+            <p>We create handmade chocolates using premium cocoa and fresh ingredients. “All chocolates are customized;
+                pricing varies based on customization.”</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section (Grid) -->
+    <section class="gallery" id="gallery">
+        <h2>Our Chocolate Collection</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="./asserts/darkchocolate.jpg" alt="dark chocolate">
+                <h3>Dark Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/milkchocolate.webp" alt="milk chocolate">
+                <h3>Milk Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/truffle chocolate.webp" alt="truffle chocolate">
+                <h3>Truffle Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/rubychocolate.webp" alt="ruby chocolate">
+                <h3>Ruby Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/bittersweet.webp" alt="bittersweet chocolate">
+                <h3>Bittersweet Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/mintchocolate.jpeg" alt="mint chocolate">
+                <h3>Mint Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/orangechocolate.webp" alt="orange chocolate">
+                <h3>Orange Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/almondchocolate.webp" alt="almond chocolate">
+                <h3>Almond Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/hazzlenutchocolate.jpg" alt="hazzlenut chocolate">
+                <h3>Hazzlenut Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/coffeechocolate.webp" alt="coffee chocolate">
+                <h3>Coffee Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/chillichocolate.jpg" alt="chilli chocolate">
+                <h3>Chilli Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/rasberrychocolate.jpg" alt="rasberry chocolate">
+                <h3>Rasberry Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/strawberrychocolate.webp" alt="strawberry chocolate">
+                <h3>Strawberry Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/caramelchocolate.webp" alt="caramel chocolate">
+                <h3>Caramel Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/peanutbutterchocolate.webp" alt="peanutbutter chocolate">
+                <h3>Peanutbutter Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/coconutchocolate.webp" alt="coconut chocolate">
+                <h3>Coconut Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/lavenderchocolate.webp" alt="lavender chocolate">
+                <h3>Lavender Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/rosechocolate.webp" alt="rose chocolate">
+                <h3>Rose Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/gingerchocolate.jpg" alt="ginger chocolate">
+                <h3>Ginger Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/matchagreenteachocolate.webp" alt="matcha green tea chocolate">
+                <h3>Matcha green tea Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/cinnamonchocolate.webp" alt="cinnamon chocolate">
+                <h3>Cinnamon Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/pistachicochocolate.jpeg" alt="pistachico chocolate">
+                <h3>Pistachico Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/sweetmaplechocolate.webp" alt="sweetmaple   chocolate">
+                <h3>Sweetmaple Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/vannilabeanchocolate.avif" alt="vannilabean chocolate">
+                <h3>Vannilabean Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/cherrychocolate.webp" alt="cherry chocolate">
+                <h3>Cherry Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/mangochocolate.webp" alt="mango chocolate">
+                <h3>Mango Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/swisschocolatebar.webp" alt="swiss chocolate">
+                <h3>Swiss Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/belgianchocolate.webp" alt="belgian chocolate">
+                <h3>Belgian Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/frenchchocolate.webp" alt=" french chocolate">
+                <h3>French Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/mexicanchocolate.webp" alt="mexican chocolate">
+                <h3>Mexican Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/venezeluanchcocolate.webp" alt="venesuzlan chocolate">
+                <h3>Venesuzlan Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/madagascarchocolate.jpeg" alt="madagascar chocolate">
+                <h3>Madagascar Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/creamfilledchocolate.webp" alt="creamfilled chocolate">
+                <h3>Creamfilled Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/fruitfilledchocolate.webp" alt="fruitfilled chocolate">
+                <h3>Fruitfilled Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/yogurtchocolate.webp" alt="yogurt chocolate">
+                <h3>Yogurt Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/ricecripsychocolate.webp" alt="ricecripsy chocolate">
+                <h3>Ricecripsy Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/marshallowcchocolate.jpg" alt="marshallow chocolate">
+                <h3>Marshallow Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/crunchychocolate.webp" alt="crunchy chocolate">
+                <h3>Crunchy Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/nutschocolate.jpg" alt="nuts chocolate">
+                <h3>Nuts Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/fruitandnutchocolate.jpg" alt="fruitandnut chocolate">
+                <h3>Fruit and nut Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/chocolatecereals.webp" alt="chocolate with cereals">
+                <h3>Chocolate with cereals</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/chocolatecookie.webp" alt="cookie chocolate">
+                <h3>Cookie Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/popcornchocolate.webp" alt="popcorn chocolate">
+                <h3>Popcorn Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/honeycombchocolate.webp" alt="honeycomb chocolate">
+                <h3>Honeycomb Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/waferchocolate.jpg" alt="wafer chocolate">
+                <h3>Wafer Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/cornchocolate.webp" alt="corn chocolate">
+                <h3>Corn Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/heartchocolate.avif" alt="valentines special chocolate">
+                <h3>Valentines special chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/animalshapechocolate.webp" alt="animalshape chocolate">
+                <h3>Animalshape Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/flowerchocolate.webp" alt="flower chocolate">
+                <h3>Flower Chocolate</h3>
+            </div>
+            <div class="card">
+                <img src="./asserts/goldchocolatecoin.jpeg" alt="goldchocolatecoin chocolate">
+                <h3>Gold coin Chocolate</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &#169;2026 Prani Chocolate Shop | Made with love <span style="color:red;">&#10084;</span>
+
+    </footer>
+
+
+
+
+</body>
+
+</html>

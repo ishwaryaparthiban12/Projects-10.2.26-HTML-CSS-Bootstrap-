@@ -1,0 +1,235 @@
+<!-- 1.Job application form using HTML and CSS (flex used) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application</title>
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+            /* Gradient color used */
+            background: linear-gradient(90deg, rgb(199, 151, 231) 0%, rgb(238, 117, 168) 42%, rgb(239, 199, 144) 100%);
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .form-section {
+            margin: 40px auto;
+            padding: 30px 40px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 800px;
+            background-color: bisque;
+
+        }
+
+        .form-input {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+
+        }
+
+        p {
+            display: flex;
+            justify-content: center;
+            font-weight: bolder;
+        }
+
+        label {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        input,
+        select {
+            font-size: 14px;
+            border: 5px solid rgba(0, 0, 0, 0.125);
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        input:hover {
+            border-color: plum;
+        }
+
+        textarea:hover {
+            border-color: plum;
+        }
+
+        select:hover {
+            border-color: plum;
+        }
+
+        textarea {
+            resize: none;
+            height: 120px;
+            border-radius: 5px;
+            padding: 10px;
+            font-size: 14px;
+            border: 5px solid rgba(0, 0, 0, 0.125);
+        }
+
+        textarea:hover {
+            border-color: plum;
+        }
+
+        .form-gender {
+            display: flex;
+            gap: 10px;
+            margin-top: 5px;
+        }
+
+        .upload {
+            margin-top: 12px;
+            padding: 12px;
+            border: 2px dashed plum;
+            border-radius: 8px;
+        }
+
+        button {
+            width: 200px;
+            padding: 8px;
+            border: none;
+            border-radius: 20px;
+            background-color: plum;
+            color: black;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        .form-accept input {
+            accent-color: plum;
+        }
+
+        .form-gender input {
+            accent-color: plum;
+        }
+
+        .form-input input {
+            accent-color: plum;
+        }
+
+        .form-accept {
+            justify-content: flex-start;
+        }
+
+        .btn {
+            display: flex;
+            justify-content: center;
+        }
+
+        @media screen and (max-width: 600px) {
+
+            body {
+                font-size: 14px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="form-section">
+        <h1>Basic Details</h1>
+        <div class="form-input">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Enter Your Name">
+        </div>
+
+        <div class="form-input">
+            <label for="age">Age</label>
+            <input type="text" id="age" placeholder="Enter your age">
+        </div>
+
+        <div class="form-input">
+            <label for="gender">Gender</label>
+            <div class="form-gender">
+                <label><input type="radio" name="gender">Male</label>
+                <label><input type="radio" name="gender">Female</label>
+                <label><input type="radio" name="gender">Other</label>
+            </div>
+        </div>
+
+        <div class="form-input">
+            <label for="email">Email id</label>
+            <input type="text" id="email" placeholder="Enter your email id">
+        </div>
+
+        <div class="form-input">
+            <label for="number">Contact Number</label>
+            <input type="text" id="number" placeholder="Enter your contact number">
+        </div>
+
+        <div class="form-input">
+            <label for="degree">Educational Details</label>
+            <select class="form-select">
+                <option>Engineering</option>
+                <option>Arts&Science</option>
+                <option>Medical</option>
+            </select>
+        </div>
+
+        <div class="form-input">
+            <label for="percentage">Percentage</label>
+            <input type="text" id="percentage" placeholder="Enter your Percentage">
+        </div>
+
+        <div class="form-input">
+            <label for="Domain">Domain</label>
+            <label><input type="checkbox" name="Domain">Back-End Developer</label>
+            <label><input type="checkbox" name="Domain">Front-End Developer</label>
+            <label><input type="checkbox" name="Domain">Full Stack Developer</label>
+        </div>
+
+        <div class="form-input">
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="Enter your location">
+        </div>
+
+
+        <div class="form-input">
+            <label for="about">About</label>
+            <textarea type="about" placeholder="About yourself"></textarea>
+        </div>
+
+        <div class="upload">
+            <label>Upload Resume</label>
+            <input type="file" multiple accept="*/*">
+        </div>
+
+        <div class="upload">
+            <label>Upload Photo</label>
+            <input type="file" multiple accept="*/*">
+        </div>
+
+        <div class="form-accept">
+            <input type="checkbox">
+            <span>I accept all terms and conditions</span>
+        </div>
+
+        <div class="btn">
+            <button>Register</button>
+        </div>
+
+    </div>
+
+    <p>&#169;2026 | All Rights Reserved</p>
+
+</body>
+
+</html>
